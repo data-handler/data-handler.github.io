@@ -258,6 +258,19 @@ main > section + section { padding-top: 5.5rem; }
   transform: translateY(-2px);
 }
 
+/* Optional screenshot, bleeding to the card's edges above its title */
+.card-shot {
+  display: block;
+  width: calc(100% + 2.8rem);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: -1.4rem -1.4rem 1.1rem;
+  border-radius: 13px 13px 0 0;
+  border-bottom: 1px solid var(--line);
+}
+
 .card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
 
 .card p {
